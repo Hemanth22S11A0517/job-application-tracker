@@ -9,6 +9,7 @@ const [refresh, setRefresh] = useState(0);
   return(
     <div className="app-container">
       <h1>Job Application Tracker</h1>
+      <p>Keep track of every opportunity. Stay ready for the next one.</p>
       <JobForm
     selectedJob={selectedJob}
     onJobSaved={() => {
